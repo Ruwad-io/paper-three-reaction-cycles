@@ -1,3 +1,5 @@
+> **This paper has moved** to https://github.com/Ruwad-io/papers/tree/main/three-reaction-cycles. This repository is kept as a read-only archive.
+
 # Global classification of limit cycles in planar three-reaction quadratic mass-action systems
 
 **Sameh Mohamed** — Ruwad, Paris, France — abonur@ruwad.io
